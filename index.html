@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Perfect Day!</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <!-- The button to trigger memes -->
+        <button id="memeBtn" onclick="showMeme()">tap for some positivity hehehe</button>
+        
+        <!-- The area where the meme image will appear -->
+        <div id="memeContainer">
+            <img id="memeImage" src="" alt="Meme will appear here" style="display: none;">
+        </div>
+    </div>
+
+    <script>
+        
+        const memes = [
+            "1196337405194670.jpeg",
+            "8022105582922924.jpeg",
+            "12314598978603414.jpeg",
+            "12314598978700529.jpeg",
+            "30680841209240087.jpeg",
+            "meme1.jpeg",
+            "meme2.jpeg",
+            "meme3.jpeg",
+            "meme4.jpeg",
+            "meme5.jpeg",
+
+        ];
+
+        function showMeme() {
+            const imgElement = document.getElementById("memeImage");
+            
+            const randomIndex = Math.floor(Math.random() * memes.length);
+            
+            imgElement.src = memes[randomIndex];
+            
+            imgElement.style.display = "block";
+        }
+    </script>
+
+</body>
+</html>
